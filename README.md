@@ -8,3 +8,4 @@
 ![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/yu0788881-glitch/reverse-lines/rank.svg)
 ![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/yu0788881-glitch/reverse-lines/reward.svg)
 Bounty: https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c
+[make.fun bounty](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
